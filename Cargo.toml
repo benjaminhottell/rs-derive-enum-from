@@ -1,0 +1,12 @@
+[package]
+name = "derive-enum-from"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+quote = "1.0.44"
+syn = { version = "2.0.115", features = ["full"] }
+zotm = { git = "https://github.com/benjaminhottell/zotm", version = "0.2.0" }
+
+[lib]
+proc-macro = true
